@@ -227,3 +227,4 @@ __marimo__/
 *.duckdb
 *.duckdb.wal
 .env
+sql/practice.sql
